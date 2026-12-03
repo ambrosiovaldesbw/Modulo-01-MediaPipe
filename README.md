@@ -54,7 +54,9 @@ flowchart TD
 
 ## Registro y evidencias
 
-Sin video demostrativo, bocetos de iteración o pruebas formales de usuario verificados.
+- [Ver video demostrativo de Cachipún](https://ambrosiovaldesbw.github.io/Miportafolio/videos/demostracion-cachipun.mp4) · Grabación del juego con una entrada de cámara de prueba. Los puntos de la mano, los gestos Piedra y Papel y los resultados de las rondas proceden de la aplicación. [Muestra de puño](https://storage.googleapis.com/mediapipe-assets/fist.jpg) y [muestra de palma](https://storage.googleapis.com/mediapipe-assets/right_hands.jpg) de MediaPipe.
+
+Faltan bocetos de iteración y un registro verificable de pruebas formales de usuario.
 
 ## Resultado y aprendizajes
 
